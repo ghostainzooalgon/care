@@ -1,32 +1,79 @@
-# EXO_MANIFEST_LOG.md - Non archivé mais lisible par l'Empereur
-# EXO_MANIFEST_LOG.md
+# EXODUS V3 - CALGAR TERMINUS - .gitignore
+# Bouclier contre les fichiers temporaires et données de test
 
-# Fichiers temporaires et résultats de run
-venv/
+# Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
+*.py[cod]
+*$py.class
+*.so
 .Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Résultats de génération (ne pas commiter)
-**/EXO_MISSION_READY.json
-**/EXO_LIP_SYNC.json
-**/EXO_DATA_RAW.json
-**/EXO_VOICE_FINAL.mp3
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
 
-# Fichiers audio de test
-**/Voice_Samples/*.wav
-**/Voice_Samples/*.mp3
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
 
-# Outils téléchargés
-tools/rhubarb-lip-sync*
-tools/res/
-tools/*.zip
+# Données de test et temporaires
+01_BUFFER/*.json
+01_BUFFER/*.mp3
+01_BUFFER/*.wav
+03_OUTPUT/*
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.tmp
+*.log
 
-# Fichiers système
+# Blender
+*.blend1
+*.blend2
+
+# Système
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Ancien Git (si présent)
+.git/
+
+# IDE
+.vscode/
+.idea/
 *.swp
 *.swo
 *~
+
+# Assets temporaires (seront sur Drive)
+02_ASSETS/Animations/*.glb
+02_ASSETS/Avatars/*.glb
+02_ASSETS/Props/*.glb
+
+# Logs
+*.log
+scanner_output.log
+
+# Fichiers de test
+test_*.mp4
+*_test.*
+*_TEST.*
